@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Reference Brand Palette */
+  --color-primary: #E99894;
+  --color-primary-hover: #DF6B65;
+  --color-primary-light: #F3C5C3;
+
+  --color-plum: #443056;
+  --color-plum-light: #60447A;
+  --color-plum-dark: #281C32;
+
+  --color-dark: #121212;
+  --color-lavender: #F9F1FE;
+  --color-lavender-deep: #E3BDFA;
+  --color-blush: #FFECEC;
+
+  /* Typography Colors */
+  --color-heading: #443056;
+  --color-text: #5F5F5F;
+  --color-text-muted: #CCCCCC;
+
+  /* Surfaces & Borders */
+  --color-bg-main: #FFFFFF;
+  --color-border: #EFE6EC;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 90px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, 'Rethink Sans', system-ui, sans-serif);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display-title {
+  font-family: var(--font-display-site, 'Onest', system-ui, sans-serif);
+}
+
+.bg-soft-gradient {
+  background: linear-gradient(90deg, var(--color-lavender) 0%, var(--color-blush) 100%);
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 9999px;
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

@@ -1,0 +1,582 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Rethink Sans",
+      "displayFontFamily": "Onest"
+    },
+    "Footer": {
+      "logoWhite": "/images/kindred-logo-white.png",
+      "logoAlt": "Kindred Fertility",
+      "columns": [
+        {
+          "title": "Our Clinic",
+          "links": [
+            {
+              "label": "About Kindred",
+              "href": "/#about"
+            },
+            {
+              "label": "Why Families Choose Us",
+              "href": "/#why-choose-us"
+            },
+            {
+              "label": "How Care Works",
+              "href": "/#process"
+            },
+            {
+              "label": "Meet Our Team",
+              "href": "/#team"
+            }
+          ]
+        },
+        {
+          "title": "Quick Links",
+          "links": [
+            {
+              "label": "Treatments",
+              "href": "/#services"
+            },
+            {
+              "label": "Patient Stories",
+              "href": "/#testimonials"
+            },
+            {
+              "label": "Common Questions",
+              "href": "/#faq"
+            },
+            {
+              "label": "Book a Visit",
+              "href": "/#contact"
+            }
+          ]
+        },
+        {
+          "title": "Treatments",
+          "links": [
+            {
+              "label": "IVF & Embryo Care",
+              "href": "/#services"
+            },
+            {
+              "label": "IUI Support",
+              "href": "/#services"
+            },
+            {
+              "label": "Egg & Sperm Freezing",
+              "href": "/#services"
+            },
+            {
+              "label": "Genetic Screening",
+              "href": "/#services"
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Visit Us",
+      "address": "123 Main St, New York, NY, USA",
+      "phoneNumber": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "emailAddress": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "newsletterLabel": "Stay updated with clinic notes",
+      "newsletterPlaceholder": "Enter your email address",
+      "newsletterSuccess": "Thank you — we have added you to our clinic updates.",
+      "copyrightText": "© 2026 Kindred Fertility. All Rights Reserved.",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "IvfCentre": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "IvfCentreHeader4": {
+              "logoLight": "/images/kindred-logo-white.png",
+              "logoDark": "/images/kindred-logo-dark.png",
+              "logoAlt": "Kindred Fertility",
+              "brandName": "Kindred",
+              "navLinks": [
+                {
+                  "label": "Home",
+                  "href": "/#hero"
+                },
+                {
+                  "label": "About",
+                  "href": "/#about"
+                },
+                {
+                  "label": "Services",
+                  "href": "/#services"
+                },
+                {
+                  "label": "Process",
+                  "href": "/#process"
+                },
+                {
+                  "label": "Team",
+                  "href": "/#team"
+                },
+                {
+                  "label": "Stories",
+                  "href": "/#testimonials"
+                },
+                {
+                  "label": "FAQ",
+                  "href": "/#faq"
+                },
+                {
+                  "label": "Contact",
+                  "href": "/#contact"
+                }
+              ],
+              "phoneLabel": "Call Anytime",
+              "phoneNumber": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "ctaLabel": "Book Visit",
+              "ctaHref": "/#contact"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "IvfCentreHero4": {
+              "id": "hero",
+              "headingLine1": "Bringing",
+              "headingLine2": "Hope Home",
+              "subtitle": "Quiet, attentive fertility care built around your family, your pace, and honest medical answers at every visit.",
+              "backgroundImage": "/images/hero-banner.jpg",
+              "backgroundAlt": "Happy parents holding their newborn baby at home",
+              "doctorCard": {
+                "name": "Dr. Elena Vance",
+                "role": "Lead IVF Specialist",
+                "ctaLabel": "Book Now",
+                "ctaHref": "/#contact",
+                "image": "/images/hero-doc.jpg",
+                "imageAlt": "Portrait of Dr. Elena Vance"
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "IvfCentreAboutUs4": {
+              "id": "about",
+              "badge": "About Us",
+              "titlePrefix": "Beside you at every step of ",
+              "titleHighlight": "your family journey",
+              "description": "Starting fertility care can feel heavy. At Kindred, you meet the same small team at each visit, get clear answers in plain language, and never feel rushed through a decision.",
+              "experienceNumber": "25+",
+              "experienceLabel": "Years",
+              "images": {
+                "main": "/images/about-1.jpg",
+                "mainAlt": "Doctor speaking with a couple in a warm consultation room",
+                "topRight": "/images/about-2.jpg",
+                "topRightAlt": "Embryologist working at a clinic microscope",
+                "bottomRight": "/images/about-3.jpg",
+                "bottomRightAlt": "Parents smiling warmly with their baby"
+              },
+              "features": [
+                {
+                  "iconKey": "family",
+                  "title": "Family-First Care",
+                  "description": "Plans shaped around your health history, comfort, and personal timeline."
+                },
+                {
+                  "iconKey": "ethics",
+                  "title": "Honest Guidance",
+                  "description": "Straightforward medical advice and transparent costs before you begin."
+                }
+              ],
+              "contactLabel": "Talk With Us",
+              "phoneNumber": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "IvfCentreServices4": {
+              "id": "services",
+              "badge": "Our Services",
+              "titlePrefix": "Complete fertility and ",
+              "titleHighlight": "IVF care",
+              "titleSuffix": " under one roof",
+              "items": [
+                {
+                  "id": "ivf-treatment",
+                  "title": "IVF & Embryo Care",
+                  "image": "/images/service-ivf.jpg",
+                  "imageAlt": "Modern IVF embryology lab bench",
+                  "iconKey": "ivf",
+                  "bullets": [
+                    "Gentle ovarian stimulation plans",
+                    "Dedicated in-house embryology lab",
+                    "Single-embryo transfer focus",
+                    "Close monitoring at every stage"
+                  ],
+                  "linkLabel": "Ask About IVF",
+                  "linkHref": "/#contact"
+                },
+                {
+                  "id": "iui-support",
+                  "title": "IUI & Cycle Support",
+                  "image": "/images/service-iui.jpg",
+                  "imageAlt": "Doctor reviewing ultrasound with a couple",
+                  "iconKey": "iui",
+                  "bullets": [
+                    "Natural or mild-medication cycles",
+                    "Precise ovulation timing checks",
+                    "Calm, private procedure rooms",
+                    "Clear follow-up with your nurse"
+                  ],
+                  "linkLabel": "Ask About IUI",
+                  "linkHref": "/#contact"
+                },
+                {
+                  "id": "egg-freezing",
+                  "title": "Egg & Sperm Freezing",
+                  "image": "/images/service-egg.jpg",
+                  "imageAlt": "Cryopreservation fertility laboratory",
+                  "iconKey": "egg",
+                  "bullets": [
+                    "Baseline hormone and reserve check",
+                    "Fast vitrification freezing method",
+                    "Long-term monitored storage",
+                    "Flexible plans for future family timing"
+                  ],
+                  "linkLabel": "Explore Freezing",
+                  "linkHref": "/#contact"
+                },
+                {
+                  "id": "genetic-screening",
+                  "title": "Genetic Screening",
+                  "image": "/images/service-genetics.jpg",
+                  "imageAlt": "Genetic counselor speaking with patients",
+                  "iconKey": "genetics",
+                  "bullets": [
+                    "Carrier screening for both partners",
+                    "Preimplantation embryo testing",
+                    "One-on-one genetic counseling",
+                    "Clear, unhurried result reviews"
+                  ],
+                  "linkLabel": "Book Screening",
+                  "linkHref": "/#contact"
+                }
+              ],
+              "bottomNote": "Every treatment plan starts with a calm, unhurried conversation.",
+              "bottomCtaLabel": "Schedule Your Visit",
+              "bottomCtaHref": "/#contact"
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "IvfCentreWhyChooseUs4": {
+              "id": "why-choose-us",
+              "badge": "Why Choose Us",
+              "titlePrefix": "Thoughtful medicine, ",
+              "titleHighlight": "built around people",
+              "centerImage": "/images/why-doc.jpg",
+              "centerImageAlt": "Smiling female fertility specialist in white coat",
+              "leftFeatures": [
+                {
+                  "iconKey": "modern",
+                  "title": "Tailored Protocols",
+                  "description": "Medication doses adjusted to your body rather than a fixed clinic template."
+                },
+                {
+                  "iconKey": "patient",
+                  "title": "Direct Doctor Access",
+                  "description": "Your primary specialist stays involved from your first scan through pregnancy."
+                }
+              ],
+              "rightFeatures": [
+                {
+                  "iconKey": "holistic",
+                  "title": "Calm Clinic Pace",
+                  "description": "Short wait times, private waiting suites, and kind nursing support."
+                },
+                {
+                  "iconKey": "tech",
+                  "title": "Clean Lab Standards",
+                  "description": "Strict air-quality and temperature checks protecting every embryo."
+                }
+              ],
+              "statValue": "1,400+",
+              "statLabel": "Healthy babies welcomed by Kindred families",
+              "ctaLabel": "Book Consultation",
+              "ctaHref": "/#contact",
+              "babyImage": "/images/why-baby.jpg",
+              "babyImageAlt": "Peaceful newborn baby wrapped in soft blanket"
+            }
+          }
+        },
+        "Marquee": {
+          "variants": {
+            "IvfCentreMarquee4": {
+              "id": "highlights",
+              "items": [
+                {
+                  "text": "Family Dreams",
+                  "outlined": false,
+                  "iconKey": "petri"
+                },
+                {
+                  "text": "Gentle Care",
+                  "outlined": true,
+                  "iconKey": "dna"
+                },
+                {
+                  "text": "Honest Answers",
+                  "outlined": false,
+                  "iconKey": "flask"
+                },
+                {
+                  "text": "New Beginnings",
+                  "outlined": true,
+                  "iconKey": "heart"
+                }
+              ]
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "IvfCentreProcess4": {
+              "id": "process",
+              "badge": "How It Works",
+              "titlePrefix": "A clear path from ",
+              "titleHighlight": "first hello to positive news",
+              "steps": [
+                {
+                  "stepNumber": "01",
+                  "title": "First Conversation",
+                  "description": "Meet your doctor, share your story, and review past records without rush.",
+                  "iconKey": "consult"
+                },
+                {
+                  "stepNumber": "02",
+                  "title": "Fertility Checkup",
+                  "description": "Simple bloodwork and ultrasound imaging to understand your baseline.",
+                  "iconKey": "assess"
+                },
+                {
+                  "stepNumber": "03",
+                  "title": "Personal Plan",
+                  "description": "We walk through clear options, timelines, and exact pricing together.",
+                  "iconKey": "monitor"
+                },
+                {
+                  "stepNumber": "04",
+                  "title": "Care & Follow-Up",
+                  "description": "Guided treatment, transfer day support, and early pregnancy monitoring.",
+                  "iconKey": "test"
+                }
+              ],
+              "bottomCaption": "Not sure where to begin? Start with a 30-minute consultation.",
+              "bottomCtaLabel": "Request an Appointment",
+              "bottomCtaHref": "/#contact"
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "IvfCentreTeam4": {
+              "id": "team",
+              "badge": "Our Team",
+              "titlePrefix": "Experienced hands, ",
+              "titleHighlight": "warm hearts",
+              "description": "Our physicians and embryologists work side by side under one roof so your care never feels fragmented.",
+              "members": [
+                {
+                  "id": "doc-1",
+                  "name": "Dr. Elena Vance",
+                  "role": "Medical Director & IVF Specialist",
+                  "image": "/images/team-doc-1.jpg",
+                  "imageAlt": "Portrait of Dr. Elena Vance"
+                },
+                {
+                  "id": "doc-2",
+                  "name": "Dr. Marcus Reid",
+                  "role": "Reproductive Endocrinologist",
+                  "image": "/images/team-doc-2.jpg",
+                  "imageAlt": "Portrait of Dr. Marcus Reid"
+                },
+                {
+                  "id": "doc-3",
+                  "name": "Dr. Priya Nair",
+                  "role": "Lead Clinical Embryologist",
+                  "image": "/images/team-doc-3.jpg",
+                  "imageAlt": "Portrait of Dr. Priya Nair"
+                },
+                {
+                  "id": "doc-4",
+                  "name": "Dr. David Chen",
+                  "role": "Male Fertility Specialist",
+                  "image": "/images/team-doc-4.jpg",
+                  "imageAlt": "Portrait of Dr. David Chen"
+                }
+              ],
+              "bottomCtaLabel": "Meet Our Team",
+              "bottomCtaHref": "/#contact"
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "IvfCentreTestimonials4": {
+              "id": "testimonials",
+              "badge": "Patient Stories",
+              "titlePrefix": "Words from ",
+              "titleHighlight": "Kindred families",
+              "items": [
+                {
+                  "id": "story-1",
+                  "name": "Hannah & Leo M.",
+                  "role": "Parents after first IVF cycle",
+                  "rating": 5,
+                  "quote": "Every nurse knew our names from week one. When we felt nervous before egg retrieval, Dr. Vance sat with us until every question was answered.",
+                  "avatar": "/images/testimonial-1.jpg",
+                  "avatarAlt": "Portrait of Hannah"
+                },
+                {
+                  "id": "story-2",
+                  "name": "Claire & Sam T.",
+                  "role": "Welcomed twins in 2025",
+                  "rating": 5,
+                  "quote": "After two clinics where we felt like a chart number, Kindred felt human. The lab team called us personally with every update.",
+                  "avatar": "/images/testimonial-2.jpg",
+                  "avatarAlt": "Portrait of Claire and Sam"
+                },
+                {
+                  "id": "story-3",
+                  "name": "Nadia & Omar K.",
+                  "role": "Egg freezing & IVF parents",
+                  "rating": 5,
+                  "quote": "No surprise bills, no rushed appointments, and genuine kindness on hard days. We are forever grateful to everyone here.",
+                  "avatar": "/images/testimonial-3.jpg",
+                  "avatarAlt": "Portrait of Omar"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "IvfCentreFaq4": {
+              "id": "faq",
+              "badge": "Common Questions",
+              "titlePrefix": "Frequently Asked ",
+              "titleHighlight": "Questions",
+              "image": "/images/faq-couple.jpg",
+              "imageAlt": "Happy couple smiling together",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "Do I need a referral to book my first visit?",
+                  "answer": "No referral is needed. You can book directly with our team by phone or using the form below, and we will help gather any previous lab records for you."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How long does a typical IVF cycle take?",
+                  "answer": "From starting cycle medications to the pregnancy blood test, one full fresh cycle usually takes about four to six weeks, with most visits lasting under 30 minutes."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Will I see the same doctor throughout my care?",
+                  "answer": "Yes. Your primary fertility specialist designs your protocol, reviews your scans, and guides every major step so you always know who is caring for you."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "When should we consider a fertility checkup?",
+                  "answer": "We generally suggest a checkup after 12 months of trying under age 35, after 6 months at age 35 or older, or sooner if you have irregular cycles or known concerns."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "IvfCentreContact4": {
+              "id": "contact",
+              "badge": "Get In Touch",
+              "titlePrefix": "Schedule your ",
+              "titleHighlight": "private consultation",
+              "description": "Leave your details below and a patient coordinator will call you back within one business day to find a time that works for you.",
+              "phoneLabel": "Phone",
+              "phoneNumber": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email",
+              "emailAddress": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "addressLabel": "Clinic Address",
+              "addressText": "123 Main St, New York, NY, USA",
+              "formTitle": "Request a Callback",
+              "namePlaceholder": "Your Full Name",
+              "emailPlaceholder": "Email Address",
+              "phonePlaceholder": "Phone Number",
+              "servicePlaceholder": "How can we help?",
+              "serviceOptions": [
+                "First Fertility Consultation",
+                "IVF Treatment",
+                "IUI Support",
+                "Egg or Sperm Freezing",
+                "Second Opinion"
+              ],
+              "messagePlaceholder": "Share any questions or preferred days...",
+              "submitLabel": "Send Request",
+              "successMessage": "Thank you for reaching out. Our coordinator will contact you shortly."
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "IvfCentreHero4"
+        },
+        {
+          "key": "AboutUs",
+          "component": "IvfCentreAboutUs4"
+        },
+        {
+          "key": "Services",
+          "component": "IvfCentreServices4"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "IvfCentreWhyChooseUs4"
+        },
+        {
+          "key": "Marquee",
+          "component": "IvfCentreMarquee4"
+        },
+        {
+          "key": "Process",
+          "component": "IvfCentreProcess4"
+        },
+        {
+          "key": "Team",
+          "component": "IvfCentreTeam4"
+        },
+        {
+          "key": "Testimonials",
+          "component": "IvfCentreTestimonials4"
+        },
+        {
+          "key": "Faq",
+          "component": "IvfCentreFaq4"
+        },
+        {
+          "key": "Contact",
+          "component": "IvfCentreContact4"
+        }
+      ]
+    }
+  }
+}
