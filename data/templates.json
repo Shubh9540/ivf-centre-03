@@ -78,9 +78,6 @@
       "phoneHref": "tel:+10000000000",
       "emailAddress": "info@xyz.com",
       "emailHref": "mailto:info@xyz.com",
-      "newsletterLabel": "Stay updated with clinic notes",
-      "newsletterPlaceholder": "Enter your email address",
-      "newsletterSuccess": "Thank you — we have added you to our clinic updates.",
       "copyrightText": "© 2026 Kindred Fertility. All Rights Reserved.",
       "poweredByLabel": "Lestow",
       "poweredByUrl": "https://lestow.com/"
@@ -108,6 +105,10 @@
                 {
                   "label": "Services",
                   "href": "/#services"
+                },
+                {
+                  "label": "Why Us",
+                  "href": "/#why-choose-us"
                 },
                 {
                   "label": "Process",

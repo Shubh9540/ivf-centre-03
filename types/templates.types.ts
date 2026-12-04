@@ -231,9 +231,6 @@ export interface FooterData {
   phoneHref: string;
   emailAddress: string;
   emailHref: string;
-  newsletterLabel: string;
-  newsletterPlaceholder: string;
-  newsletterSuccess: string;
   copyrightText: string;
   poweredByLabel: string;
   poweredByUrl: string;

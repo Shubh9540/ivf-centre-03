@@ -1,9 +1,6 @@
-'use client';
-
-import { FormEvent, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { FiArrowRight, FiMail, FiMapPin, FiPhone } from 'react-icons/fi';
+import { FiMail, FiMapPin, FiPhone } from 'react-icons/fi';
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter } from 'react-icons/fa6';
 import { FooterData } from '@/types/templates.types';
 
@@ -12,16 +9,6 @@ interface FooterProps {
 }
 
 export function Footer({ data }: FooterProps) {
-  const [email, setEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
-
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    if (!email.trim()) return;
-    setSubscribed(true);
-    setEmail('');
-  };
-
   return (
     <footer className="w-full bg-[var(--color-bg-main)] pt-4">
       <div className="relative overflow-hidden rounded-t-[36px] lg:rounded-t-[48px] bg-[var(--color-plum)] text-white">
@@ -115,35 +102,7 @@ export function Footer({ data }: FooterProps) {
                 </Link>
               ))}
             </div>
-
-            <form
-              onSubmit={handleSubmit}
-              className="w-full lg:w-auto flex items-center bg-white/10 border border-white/20 rounded-full pl-4 pr-1.5 py-1.5 max-w-md"
-            >
-              <input
-                type="email"
-                required
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                aria-label={data.newsletterLabel}
-                placeholder={data.newsletterPlaceholder}
-                className="w-full min-w-0 bg-transparent text-sm text-white placeholder:text-white/65 focus:outline-none pr-2"
-              />
-              <button
-                type="submit"
-                aria-label={data.newsletterLabel}
-                className="w-9 h-9 rounded-full bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-white flex items-center justify-center shrink-0 transition-colors"
-              >
-                <FiArrowRight className="w-4 h-4" />
-              </button>
-            </form>
           </div>
-
-          {subscribed && (
-            <p className="text-center text-xs text-[var(--color-primary-light)] mt-3">
-              {data.newsletterSuccess}
-            </p>
-          )}
 
           <div className="mt-8 pt-6 border-t border-white/15 flex items-center justify-center text-xs sm:text-sm text-[var(--color-text-muted)]">
             <p className="text-center">
