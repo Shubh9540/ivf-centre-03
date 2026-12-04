@@ -13,15 +13,36 @@ interface HeaderProps {
 export function Header({ data }: HeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeHref, setActiveHref] = useState(data.navLinks[0]?.href ?? '/#hero');
 
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 40);
+
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+      if (atBottom && data.navLinks.length > 0) {
+        setActiveHref(data.navLinks[data.navLinks.length - 1].href);
+        return;
+      }
+
+      let current = data.navLinks[0]?.href ?? '/#hero';
+      for (const item of data.navLinks) {
+        const id = item.href.split('#')[1];
+        if (!id) continue;
+        const el = document.getElementById(id);
+        if (!el) continue;
+        if (el.getBoundingClientRect().top <= 160) {
+          current = item.href;
+        }
+      }
+      setActiveHref(current);
     };
+
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [data.navLinks]);
 
   return (
     <header
@@ -51,19 +72,26 @@ export function Header({ data }: HeaderProps) {
               : 'bg-[var(--color-plum-dark)]/55 backdrop-blur-md border border-white/25'
           }`}
         >
-          {data.navLinks.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${
-                scrolled
-                  ? 'text-[var(--color-dark)] hover:bg-white hover:text-[var(--color-plum)]'
-                  : 'text-white/95 hover:bg-white/15 hover:text-white'
-              }`}
-            >
-              {item.label}
-            </Link>
-          ))}
+          {data.navLinks.map((item) => {
+            const isActive = activeHref === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setActiveHref(item.href)}
+                aria-current={isActive ? 'page' : undefined}
+                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${
+                  isActive
+                    ? 'bg-[var(--color-primary)] text-white shadow-sm'
+                    : scrolled
+                      ? 'text-[var(--color-dark)] hover:bg-white hover:text-[var(--color-plum)]'
+                      : 'text-white/95 hover:bg-white/15 hover:text-white'
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="hidden lg:flex items-center gap-4 shrink-0">
@@ -110,16 +138,27 @@ export function Header({ data }: HeaderProps) {
       {mobileOpen && (
         <div className="lg:hidden mt-3 mx-4 rounded-3xl bg-white shadow-xl border border-[var(--color-border)] p-5">
           <nav className="flex flex-col gap-1">
-            {data.navLinks.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setMobileOpen(false)}
-                className="px-4 py-2.5 rounded-2xl text-[var(--color-plum)] font-medium hover:bg-[var(--color-lavender)] transition-colors"
-              >
-                {item.label}
-              </Link>
-            ))}
+            {data.navLinks.map((item) => {
+              const isActive = activeHref === item.href;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => {
+                    setActiveHref(item.href);
+                    setMobileOpen(false);
+                  }}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`px-4 py-2.5 rounded-2xl font-medium transition-colors ${
+                    isActive
+                      ? 'bg-[var(--color-primary)] text-white'
+                      : 'text-[var(--color-plum)] hover:bg-[var(--color-lavender)]'
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
           </nav>
           <div className="mt-4 pt-4 border-t border-[var(--color-border)] flex flex-col gap-3">
             <a
